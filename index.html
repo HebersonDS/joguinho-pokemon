@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <link rel="stylesheet" href="CSS/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joguinho de Pokémon do Heberson</title>
+</head>
+
+<body>
+    <header id="titulo">
+        <h1>
+            Pokémon do Heberson 
+            <img id="imagemTitulo" src="imgs/pokebola.png"><br>
+        </h1>
+        <h2 id="subtitulo">Qual tipo de Pokémon você prefere?</h2>
+    </header>
+
+    <div id="painelEsquerdo">
+        <div id="pontuacao">Pontuação: 0</div>
+        <div id="erros">Erros: 0</div>
+    </div>
+    <section id="areaPrincipal">
+
+        <div class="grupoBotoes">
+            <button class="botoes fogo" data-tipo="fire">Fogo</button>
+            <button class="botoes agua" data-tipo="water">Água</button>
+            <button class="botoes planta" data-tipo="grass">Planta</button>
+        </div>
+
+        <div id="pokemonsSelecionados">
+            <p id="statusAPI"></p>
+            <h2 class="msgh2">Seus Pokémons</h2>
+            
+            <div id="imagensPokemons">
+
+            </div>
+
+            <div id="msgOrienta">
+                <h2 class="msgh2">Prepare-se para a caçada!</h2>
+            <p id="paragrafoPoke">
+                Clique apenas nos Pokemons do tipo <br>
+            </p>
+            <p>Evite os de outros tipos!</p>
+            </div>
+            
+        </div>
+
+        <button id="iniciarJogo">Iniciar Jogo</button>
+
+        
+
+        <div id="areaDeJogo">
+            <div id="pokemonsJogo">
+                
+            </div>
+        </div>
+
+        
+
+    </section>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
